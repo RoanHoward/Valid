@@ -2,7 +2,7 @@
 
 **Anonymous polling platform powered by AI semantic search.**
 
-[Live Demo →](https://valid.vercel.app)
+[Live Demo → Soon]
 
 ---
 
